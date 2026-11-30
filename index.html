@@ -84,8 +84,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 <main id="home" class="wrap view" style="padding-top:36px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px">
 
 <section class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-<div style="background:var(--navy);border-radius:14px;padding:14px 16px"><div class="stat-num" style="color:var(--gold)">2 days</div><div style="font-size:var(--fs-body);color:var(--cream);margin-top:6px">until the next IRRC vote: Thursday, November 19, 2026</div></div>
-<div class="card"><div class="stat-num">5</div><div style="font-size:var(--fs-body);color:var(--muted);margin-top:6px">open rules we're watching</div></div>
+<div style="background:var(--navy);border-radius:14px;padding:14px 16px"><div class="stat-num" style="color:var(--gold)" id="nextDays">2 days</div><div style="font-size:var(--fs-body);color:var(--cream);margin-top:6px"><span id="nextLabel">until the next deadline: Thursday, November 19, 2026</span></div></div>
+<div class="card"><div class="stat-num" id="openCount">5</div><div style="font-size:var(--fs-body);color:var(--muted);margin-top:6px">open rules we're watching</div></div>
 <div class="card"><div class="stat-num">3</div><div style="font-size:var(--fs-body);color:var(--muted);margin-top:6px">channels, checked every morning</div></div>
 </section>
 
@@ -100,8 +100,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 </div>
 <div id="list" style="display:flex;flex-direction:column;gap:12px">
-<article class="alert hot" data-ch="health family">
-<div class="days"><b style="color:var(--red)">2</b><span>days left</span></div>
+<article class="alert hot" data-ch="health family" data-deadline="2026-11-19">
+<div class="days"><b class="dl" style="color:var(--red)">2</b><span class="dlw">days left</span></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="tag" style="color:var(--navy)"><i style="color:var(--gold-soft)"></i>Health · Family and children</span></div>
 <div class="display" style="font-weight:900;font-size:var(--fs-card);line-height:1.2">Psychiatric residential treatment facilities for youth</div>
@@ -110,8 +110,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 <a class="btn btn-gold" href="#reg-14-555" style="flex:none">Read the alert</a>
 </article>
-<article class="alert" data-ch="schools health">
-<div class="days"><b style="color:var(--red)">2</b><span>days left</span></div>
+<article class="alert" data-ch="schools health" data-deadline="2026-11-19">
+<div class="days"><b class="dl" style="color:var(--red)">2</b><span class="dlw">days left</span></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="tag" style="color:var(--navy)"><i style="color:var(--gold-soft)"></i>Schools · Health</span></div>
 <div class="display" style="font-weight:900;font-size:var(--fs-card);line-height:1.2">Vision screening and comprehensive eye exams for children</div>
@@ -120,8 +120,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 <a class="btn btn-gold" href="https://www.irrc.state.pa.us/regulations/RegSrchRslts.cfm?ID=3463" style="flex:none">Official record ↗</a>
 </article>
-<article class="alert" data-ch="health">
-<div class="days"><b style="color:var(--red)">2</b><span>days left</span></div>
+<article class="alert" data-ch="health" data-deadline="2026-11-19">
+<div class="days"><b class="dl" style="color:var(--red)">2</b><span class="dlw">days left</span></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="tag" style="color:var(--navy)"><i style="color:var(--gold-soft)"></i>Health</span></div>
 <div class="display" style="font-weight:900;font-size:var(--fs-card);line-height:1.2">Continuing education for psychologists</div>
@@ -130,8 +130,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 <a class="btn btn-gold" href="https://www.irrc.state.pa.us/regulations/RegSrchRslts.cfm?ID=3452" style="flex:none">Official record ↗</a>
 </article>
-<article class="alert" data-ch="health family">
-<div class="days"><b style="color:var(--navy)">16</b><span>days left</span></div>
+<article class="alert" data-ch="health family" data-deadline="2026-12-03">
+<div class="days"><b class="dl" style="color:var(--navy)">16</b><span class="dlw">days left</span></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="tag" style="color:var(--navy)"><i style="color:var(--gold-soft)"></i>Health · Family and children</span></div>
 <div class="display" style="font-weight:900;font-size:var(--fs-card);line-height:1.2">New associate licenses for marriage and family therapists and counselors</div>
@@ -140,8 +140,8 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 <a class="btn btn-gold" href="https://www.irrc.state.pa.us/regulations/RegSrchRslts.cfm?ID=3489" style="flex:none">Official record ↗</a>
 </article>
-<article class="alert" data-ch="health">
-<div class="days"><b style="color:var(--navy)">20</b><span>days left</span></div>
+<article class="alert" data-ch="health" data-deadline="2026-12-07">
+<div class="days"><b class="dl" style="color:var(--navy)">20</b><span class="dlw">days left</span></div>
 <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="tag" style="color:var(--navy)"><i style="color:var(--gold-soft)"></i>Health</span></div>
 <div class="display" style="font-weight:900;font-size:var(--fs-card);line-height:1.2">Payment rules for behavioral health crisis services</div>
@@ -194,7 +194,7 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 <div style="flex:1 1 300px;background:var(--navy);border-radius:18px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:8px">
 <div class="eyebrow" style="color:var(--gold-soft)">Countdown</div>
 <div style="display:flex;align-items:baseline;gap:12px">
-<span class="display" style="font-weight:900;font-size:var(--num-hero);line-height:.85;color:var(--gold)">2</span>
+<span class="display" style="font-weight:900;font-size:var(--num-hero);line-height:.85;color:var(--gold)" id="heroDays" data-deadline="2026-11-19">2</span>
 <span class="display" style="font-weight:700;font-size:20px;color:var(--gold);text-transform:uppercase;letter-spacing:.08em">days</span>
 </div>
 <div style="font-size:var(--fs-body);color:var(--cream);font-weight:600">until the IRRC votes to approve or reject it</div>
@@ -369,7 +369,7 @@ Thank you for your careful review.
 <div style="border-top:1px solid var(--navy2)">
 <div class="wrap" style="padding-top:14px;padding-bottom:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:var(--fs-label);color:#E8DFB8">
 <span>© 2026 Hope for PA. All rights reserved.</span>
-<span>Watchman on the Wall · Version 1.6 · Updated Tuesday, November 17, 2026, 3:30 p.m. ET</span>
+<span>Watchman on the Wall · Version 1.7 · Updated Tuesday, November 17, 2026, 3:30 p.m. ET</span>
 </div>
 </div>
 </footer>
@@ -395,6 +395,29 @@ var t=h?document.getElementById(h):null;var inDetail=h.indexOf('reg-')===0||(t&&
 d.hidden=!inDetail;m.hidden=inDetail;
 if(h.indexOf('reg-')===0){window.scrollTo(0,0)}else if(t){t.scrollIntoView()}else{window.scrollTo(0,0)}}
 window.addEventListener('hashchange',route);route();
+})();
+</script>
+<script>
+(function(){
+var today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date());
+function d(iso){var p=iso.split('-');return Date.UTC(+p[0],+p[1]-1,+p[2])}
+function left(iso){return Math.round((d(iso)-d(today))/864e5)}
+function full(iso){return new Date(d(iso)).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})}
+var open=[];
+document.querySelectorAll('#list .alert[data-deadline]').forEach(function(a){
+var n=left(a.dataset.deadline),b=a.querySelector('.dl'),w=a.querySelector('.dlw');
+if(n<0){a.remove();return}
+open.push(a.dataset.deadline);
+b.textContent=n===0?'0':n; w.textContent=n===0?'today':(n===1?'day left':'days left');
+b.style.color=n<=7?'var(--red)':'var(--navy)';});
+var oc=document.getElementById('openCount');if(oc)oc.textContent=open.length;
+open.sort();var nd=document.getElementById('nextDays'),nl=document.getElementById('nextLabel');
+if(nd&&open.length){var n=left(open[0]);nd.textContent=n===0?'Today':(n+(n===1?' day':' days'));nl.textContent='until the next deadline: '+full(open[0])}
+else if(nd){nd.textContent='All clear';nl.textContent='No open deadlines right now. We check every morning.'}
+var h=document.getElementById('heroDays');
+if(h){var n=left(h.dataset.deadline),w=h.nextElementSibling;
+if(n<0){h.textContent='Vote held';h.style.fontSize='var(--num-stat)';if(w)w.textContent=''}
+else{h.textContent=n;if(w)w.textContent=n===0?'today':(n===1?'day':'days')}}
 })();
 </script>
 </body>
