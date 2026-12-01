@@ -80,6 +80,12 @@ ul.plain{margin:0;padding-left:22px;font-size:var(--fs-body);line-height:1.7;col
 </div>
 </section>
 <div style="height:6px;background:var(--gold)"></div>
+<div style="background:var(--navy)">
+<div class="wrap" style="padding-top:10px;padding-bottom:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:center">
+<span class="tag" style="color:var(--gold)"><i></i>Last updated: <span id="topUpdated" style="color:var(--cream);letter-spacing:.04em">Monday, November 30, 2026, 8:30 p.m. ET</span></span>
+<span class="tag" style="color:#E8DFB8;letter-spacing:.06em">Checked every morning</span>
+</div>
+</div>
 
 <main id="home" class="wrap view" style="padding-top:36px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px">
 
@@ -369,7 +375,7 @@ Thank you for your careful review.
 <div style="border-top:1px solid var(--navy2)">
 <div class="wrap" style="padding-top:14px;padding-bottom:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:var(--fs-label);color:#E8DFB8">
 <span>© 2026 Hope for PA. All rights reserved.</span>
-<span>Watchman on the Wall · Version 1.7 · Updated Tuesday, November 17, 2026, 3:30 p.m. ET</span>
+<span id="verLine">Watchman on the Wall · Version 1.8 · Updated Monday, November 30, 2026, 8:30 p.m. ET</span>
 </div>
 </div>
 </footer>
@@ -419,6 +425,9 @@ if(h){var n=left(h.dataset.deadline),w=h.nextElementSibling;
 if(n<0){h.textContent='Vote held';h.style.fontSize='var(--num-stat)';if(w)w.textContent=''}
 else{h.textContent=n;if(w)w.textContent=n===0?'today':(n===1?'day':'days')}}
 })();
+</script>
+<script>
+(function(){var v=document.getElementById('verLine'),t=document.getElementById('topUpdated');if(v&&t){var m=v.textContent.match(/Updated (.+ET)/);if(m)t.textContent=m[1]}})();
 </script>
 </body>
 </html>
